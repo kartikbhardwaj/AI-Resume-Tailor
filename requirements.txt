@@ -1,0 +1,19 @@
+# LinkedIn Job Scraper & AI Resume Tailoring - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+selenium>=4.15.0
+beautifulsoup4>=4.12.0
+pandas>=2.0.0
+requests>=2.31.0
+python-docx>=0.8.11
+
+# Optional: For .env file support
+python-dotenv>=1.0.0
+
+# Web driver (ChromeDriver will be managed by Selenium)
+# Make sure Chrome browser is installed on your system
+
+# Structured LLM output support
+jsonschema>=4.21.0
+docx2pdf
